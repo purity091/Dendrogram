@@ -1,0 +1,5 @@
+{
+  "name": "Tree Diagram Explorer",
+  "description": "A hierarchical data visualization tool for exploring tree and radial tree layouts.",
+  "requestFramePermissions": []
+}
